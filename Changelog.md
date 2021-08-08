@@ -12,7 +12,8 @@
 ## Data Changes
 
 * Started some general database cleanup, improving consistency and hopefully allowing for more efficient code in future
-
+* Increased index of Wild Animals
+* Increased index of Livestock
 
 ## Tweaks and improvements
 
