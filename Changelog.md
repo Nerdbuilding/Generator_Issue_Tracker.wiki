@@ -12,8 +12,8 @@
 ## Data Changes
 
 * Started some general database cleanup, improving consistency and hopefully allowing for more efficient code in future
-* Increased index of Wild Animals
-* Increased index of Livestock
+* Increased index of Wild Animals to offer more variety
+* Increased index of Livestock to offer wider range of mundane livestock
 
 ## Tweaks and improvements
 
