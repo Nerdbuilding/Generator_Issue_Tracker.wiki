@@ -1,6 +1,6 @@
 # Pre-Alpha0.0.2.1 - Hotfix
 
-* Fixed assigning professions to more middled age and early senior members of a settlement than actually existed: Put the farmer zombies back in the ground.
+* Fixed assigning professions to more middled age and early senior members of a settlement than actually existed: Put the farmer zombies back in the ground. (#24)
 
 # Pre-Alpha 0.0.2 Updates
 
