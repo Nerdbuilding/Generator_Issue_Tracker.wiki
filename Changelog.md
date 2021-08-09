@@ -1,4 +1,8 @@
-# Nerdbuilding Pre-Alpha 0.0.2 Updates
+# Pre-Alpha0.0.2.1 - Hotfix
+
+* Fixed assigning professions to more middled age and early senior members of a settlement than actually existed: Put the farmer zombies back in the ground.
+
+# Pre-Alpha 0.0.2 Updates
 
 ## New Features
 
