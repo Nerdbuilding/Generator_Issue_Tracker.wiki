@@ -1,3 +1,25 @@
+# Pre-Alpha0.0.4
+_September 19, 2021_
+
+## New Features
+
+* There is now a new "Districts" tab that will appear when a settlement has districts
+* Districts now have a population, their own building styles, and descriptors of their aesthetic, cleanliness, and upkeep
+* Settlements without districts or settlements where some urban population lives outside of any established distrct will also have a "non-district" building style, aesthetic, cleanliness, and upkeep. This is combined with the the information of the districts to generate averages for the entire settlement
+* The population of a settlement is now divided between "urban" and "rural" to describe how many people live in the settlement proper and how many live in the surrounding lands
+
+## Tweaks and Improvements
+
+* The number of settlements a registered user can save to their account is up from 5 to 15
+* Registered and verified users mus tnow only wait 2 seconds to regenerate, down from 5
+* Wild animals now take into account the geography of the settlement
+* When you load in a previously saved settlement from your account or browser with an outdated version, the updated version should now be re-saved to prevent certain information from changing each time you load it
+
+## Bugfixes
+
+* Livestock counts will no longer display decimals. You should no longer have 834.25344589782 ducks
+* Fixed an issue with authentication information loading incorrectly until a page refresh
+
 # Pre-Alpha0.0.3
 _August 15, 2021_
 
