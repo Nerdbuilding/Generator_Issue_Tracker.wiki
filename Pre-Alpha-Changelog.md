@@ -1,3 +1,12 @@
+# Pre-Alpha0.0.4.1
+_October 2, 2021_
+
+## Bug Fixes
+
+* Fixed a generation error that could occur when preselecting a biome (#58)
+* If an error occurs while filtering dropdown options, the site will now fallback to the previous options you had selected which resulted in successful filtering. This should hopefully prevent problems caused by delays that might allow a user to unknowingly select options that should not be allowed. (#59)
+
+
 # Pre-Alpha0.0.4
 _September 19, 2021_
 
