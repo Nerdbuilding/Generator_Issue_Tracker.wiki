@@ -1,3 +1,11 @@
+# Pre-Alpha0.0.4.2
+_October 16, 2021_
+
+## Bug Fixes
+
+* Attempting to upload the wrong version of settlement data (the reader-friendly instead of the raw) should now display a descriptive error instead of locking up the modal. (#62)
+
+
 # Pre-Alpha0.0.4.1
 _October 2, 2021_
 
