@@ -14,7 +14,8 @@ Due to the greatly revamped generation of animals, loading up or importing old s
 ## Tweaks and Improvements
 
 * More than 2 wild animals will now generate, ensuring a mix of prey and predator species to support the new food sources system
-* Trees, fish, livestock, and wild animals have been removed from the "Resources" tab, as they are now displayed in greater details on the "Flaura and Fauna" tab
+* Trees, fish, livestock, and wild animals have been removed from the "Resources" tab, as they are now displayed in greater details on the "Flaura and Fauna" tab.
+* Each water feature will now generate a number of fish depending on it's size. (Oceans will have a larger variety of fish than lakes or narrow rivers etc).
 * The message length for feedback has been reduced to 50, down from 100 characters. We want detailed feedback, but if you're just reporting a typo, 100 characters might be hard to fit without padding in some nonsense.
 * The feedback form button will now become available once the RECAPTCHA is passed, but will display an error message if the other requirements of the form are not met when it is clicked. This will hopefully make requirements clearer.
 * Backend code improvements
