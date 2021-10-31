@@ -1,3 +1,41 @@
+# Pre-Alpha0.0.5
+_October 31, 2021_
+
+## IMPORTANT NOTICE
+Due to the greatly revamped generation of animals, loading up or importing old settlements will result in a complete regeneration of livestock, fish/aquatic animals, wild animals, flora, and professions. Unfortunately, there isn't a reliable way to make the existing data backward compatible.
+
+## New Features
+
+* Flora and Fauna Tab: All the most prominant plants and animals in the settlement's region will now be detailed in a new Flora and Fauna tab, separated into categories with some (hopefully) useful information
+* Animal Food Sources: Animals gotta' eat, and in our continued effort to make sure generations follow some standards of reality, animals will now require that fitting sources of food are available in order to generate.
+* Choose Water Features: You now have the option of selecting which water features you would like to generate in your settlement. The "Primary Water Feature" is tied to the greater landform, and the "Secondary Water Feature" is tied to the landscape and/or what is necessary to support settlements of certain sizes.
+* Settlements on certain landscapes will now generate on the leeward or windward side
+
+## Tweaks and Improvements
+
+* More than 2 wild animals will now generate, ensuring a mix of prey and predator species to support the new food sources system
+* Trees, fish, livestock, and wild animals have been removed from the "Resources" tab, as they are now displayed in greater details on the "Flaura and Fauna" tab
+* The message length for feedback has been reduced to 50, down from 100 characters. We want detailed feedback, but if you're just reporting a typo, 100 characters might be hard to fit without padding in some nonsense.
+* The feedback form button will now become available once the RECAPTCHA is passed, but will display an error message if the other requirements of the form are not met when it is clicked. This will hopefully make requirements clearer.
+* Backend code improvements
+* System emails will now come from "noreply@nerdbuilding.com" instead of a much longer, less professional-looking address.
+
+## UI Changes
+
+* The site has received a bit of a UI overhaul in an effort to make it more mobile friendly.
+	* Layout changes on the landing page
+	* The sidebar on the generator page is now gone. Instead, there is a menu button in the top right corner of the screen that will display the options previously in that panel, as well as account related buttons which were previously on the top bar. this menu will be available site-wide and should redirect you to the generator page if you choose to upload/import a settlement while viewing a different page
+* The "Resources" block on the "Overview" tab has been tweaked slightly. Wild animals have now been split from livestock and "Fish" has been changed to "Aquatic Animals", allowing for a wider array of options: Whales aren't fish.
+
+## Data Changes
+
+* Greatly expanded the number of wild and aquatic animals available for generation
+
+## Bugfixes
+
+* Minor typo and grammar fixes
+
+
 # Pre-Alpha0.0.4.2
 _October 16, 2021_
 
