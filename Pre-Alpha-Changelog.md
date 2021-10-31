@@ -30,7 +30,10 @@ Due to the greatly revamped generation of animals, loading up or importing old s
 
 ## Data Changes
 
-* Greatly expanded the number of wild and aquatic animals available for generation
+* Greatly expanded the number of wild and aquatic animals available for generation.
+* Expanded the products and uses of plants and animals.
+* Added the "Fungus" type of flora.
+* Increased accuracy of some flora/fauna generation requirements.
 
 ## Bugfixes
 
