@@ -1,3 +1,10 @@
+# Pre-Alpha0.0.5.1 - Hotfix
+
+## Bug Fixes
+
+* Corrected an oversight in landscape filtering that would allow impossible landscapes to be selected during generation even though they were filtered out in the dropdowns - causing generation to fail. (#71)
+
+
 # Pre-Alpha0.0.5
 _October 31, 2021_
 
