@@ -1,3 +1,12 @@
+# Pre-Alpha0.0.7.1
+_February 10, 2022_
+
+## New Features
+
+*NOTICE:* Due to the recent changes in EU laws, we've switched off our Google Analytics tracking to be more GDPR compliant. We're looking into other, less invasive analytics solutions, but for now, we no longer have any idea what you're doing on our site, so behave!
+
+* *New Export Options:* In addition to the new BBCode export option, we've also added export options for HTML, Textile, and Markdown. Users of Obsidian Portal, Legend Keeper, and GM Binder should now find it easier to get some information about their settlement in an easily copy/paste format.
+
 # Pre-Alpha0.0.7
 _January 31, 2022_
 
