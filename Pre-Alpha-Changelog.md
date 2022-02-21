@@ -1,4 +1,9 @@
 # Pre-Alpha0.0.7.2
+_February 21, 2022_
+
+## Tweaks and Improvements
+
+* Changed heading levels in exported markup to be one level lower - section headings should start at level 2 instead of 1
 
 ## Bug Fixes
 
@@ -6,6 +11,7 @@
 * Measurements should now change from metric to customary in exported BBCode, HTML, Textile, and Markdown depending on your current setting
 * The list of properties on Water Features should now behave properly when there are 2 features
 * Bulleted lists in Textile and Markdown have been fixed
+
 
 # Pre-Alpha0.0.7.1
 _February 10, 2022_
