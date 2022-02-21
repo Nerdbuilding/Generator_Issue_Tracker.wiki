@@ -1,3 +1,12 @@
+# Pre-Alpha0.0.7.2
+
+## Bug Fixes
+
+* Newly created World Anvil articles should no longer be marked as NSFW - We don't give you that kind of data (yet)
+* Measurements should now change from metric to customary in exported BBCode, HTML, Textile, and Markdown depending on your current setting
+* The list of properties on Water Features should now behave properly when there are 2 features
+* Bulleted lists in Textile and Markdown have been fixed
+
 # Pre-Alpha0.0.7.1
 _February 10, 2022_
 
