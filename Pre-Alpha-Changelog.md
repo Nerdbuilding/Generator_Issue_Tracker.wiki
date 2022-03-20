@@ -1,3 +1,30 @@
+# Pre-Alpha0.0.8
+_March 20, 2022_
+
+## New Features
+
+* **Dropdown Tooltips:** Perhaps one of our most requested features has been to give some description of the various features of a settlement's environment. This is a massive project, but we're happy to present to you tooltips which will display when you hover over an option in one of the dropdown boxes for choosing things before generation. You can still Google "dissected Breaklands" if you want, but if a brief description will suffice, we've finally got you covered!
+Note: Basic tooltips don't work on mobile, so we'll keep working on a solution for mobile users
+* **Choose What to Export:** Now, when you choose to export a settlement to World Anvil or download/copy settlement markup, you can optionally exclude certain sections of information if it isn't relevant to your specific needs. Just click the "Include Sections" button and uncheck the sections you don't want.
+
+## Tweaks and Improvements
+
+* **Population Age Ranges:** On the demographics tab, the column headings of the population table will now display the age range of each group.
+
+## UI Changes
+
+* **Hamburger Menu:** Apparently, white on white is pretty difficult to see - go figure! We've changed the icon color to make it stand out a bit more when the button is white.
+
+## Data Changes
+
+* **More Races:** For variety, we've added more race names to the list. As usual, we have no idea what kinds of people live in your world, but you're a little more likely to find your primary in the list. Our next update will allow for some filtering based on game system, so you'll be able to filter the list somewhat.
+
+## Bugfixes
+
+* Stone generation should now properly obey the restrictions on temperature zones.
+* Plenty of typo fixes
+
+
 # Pre-Alpha0.0.7.2
 _February 21, 2022_
 
