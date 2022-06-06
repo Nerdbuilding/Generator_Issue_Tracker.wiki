@@ -4,7 +4,7 @@ _June 6th, 2022_
 ## New Features
 
 * **Water Tables:** This one's been in the works for a while and is still in an early stage, but settlements will now display the depth of the water table and whether it will typically rise or fall during a given season. Some seasons may also indicate that flooding is possible, should the water table rise enough. You might also occasionally generate a settlement which has an aquifer.
-* **Population Ranges:** For those of you who want a little more fine-grained control over the range of population in your settlements, there is now a new feature in the More Options dialog for just that. You can narrow the range within a selected settlement type, or you can simply set a range and the generator will only generate settlements which support a population within that range.
+* **Population Ranges:** For those of you who want a little more fine-grained control over the range of population in your settlements, there is now a new feature in the "More Options" dialog for just that. You can narrow the range within a selected settlement type, or you can simply set a range and the generator will only generate settlements which support a population within that range.
 * **Sources for Races:** Also in the More Options modal, there is now a new selection for the RPG source from which you'd like your primary race to be chosen. These are basic for now, but we will be expanding into more game systems and fantasy settings as time goes on.
 
 ## Tweaks and Improvements
