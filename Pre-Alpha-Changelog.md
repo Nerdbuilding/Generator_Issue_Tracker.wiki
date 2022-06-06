@@ -1,3 +1,26 @@
+# Pre-Alpha0.0.9
+_June 6th, 2022_
+
+## New Features
+
+* **Water Tables:** This one's been in the works for a while and is sitll in an early stage, but settlements will now display the depth of the water table and whether it will typically rise or fall during a given season. Some seasons may also indicate that flooding is possible, should the water table rise enough. You might also occasionally generate a settlement which has an aquefer.
+* **Population Ranges:** For those of you who want a little more fine-grained control over the range of population in your settlements, there is now a new feature in the More Options dialog for just that. You can narrow the range within a selected settlement type, or you can simply set a range and the generator will only generate settlements which support a population within that range.
+* **Sources for Races:** Also in the More Options modal, there is now a new selection for the RPG source from which you'd like your primary race to be chosen. These are basic for now, but we will be expanding into more game systems and fantasy settings as time goes on.
+
+## Tweaks and Improvements
+
+* Your browser should now remember your choice for the measurement system you prefer to use (if you aren't in incognito mode). US users should no longer need to select "Customary" every time you load up the site.
+* Major under-the-hood code refactors that will be ongoing. These are meant to make expanding functionality easier, cleaner, and less prone to bugs/regressions.
+
+## Data Changes
+
+* More races to fit with the added game systems.
+
+## Bugfixes
+
+* A bunch of bug fixes related to the refactor. Please report any weirdness we failed to catch!
+
+
 # Pre-Alpha0.0.8
 _March 20, 2022_
 
