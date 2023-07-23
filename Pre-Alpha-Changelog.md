@@ -1,3 +1,31 @@
+# Pre-Alpha0.0.10
+_July 23, 2023_
+
+This update is mostly under-the-hood code cleanup, but we've also thrown a couple tiny new things and some bug fixes in here.
+
+## New Features
+
+* *Email List:* You might have noticed the email list signup block on the homepage. This is a separate signup from your Nerdbuilding account so you can specifically opt in to non-system emails. We have no reason to send you a bunch of crap every day, so no worries about spam. We'll mostly sed out big announcements, like app updates, crowd-funding opportunities, or even sometimes free stuff!
+
+## Tweaks and Improvements
+
+* *Code Improvements:* The effort to clean up and update the code continues. You might not notice anything, but better code is easier to work with and less prone to bugs. It's like... serving food out of a dirty kitchen versus a clean one. Yeah, probably the best analogy we could think of. _shudders_
+
+## UI Changes
+
+* *Homepage Logo:* We made the logo a more reasonable size. Now you can tell there are other things on the page!
+
+## Data Changes
+
+* *New Fantasy Races and Sources:* We've added 2 new sources and the races to go with them: Dragon Age and The Legend of Zelda. Now, if your RPG is set in Thedas or Hyrule, you shouldn't need to do as much converting.
+
+## Bugfixes
+
+* Fixed fish being repeated in the list of an animal's food sources.
+* Fixed a bug with fauna generation where predator animals wouldn't take certain prey into account. Polarbears will no longer subsist only off of clams, clams, and oisters when there are perfectly good penguins woddling around.
+* Fixed a problem with the link generated in some of our system emails, which prevented some users from verifying their email address for shorter cooldowns and whatnot
+
+
 # Pre-Alpha0.0.9
 _June 6th, 2022_
 
