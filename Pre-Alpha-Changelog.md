@@ -1,3 +1,13 @@
+# Pre-Alpha0.1.0
+_May 05, 2024
+
+_
+
+This was another under-the-hood update. Our front end code has been entirely converted to TypeScript for more robust error catching while developing, and we've also switched to using Redux Toolkit for state management. This along with some changes to our build process has been part of ongoing effort to improve website performance with smaller file sizes and excluding development code from the production build.
+
+Oh, and the logo is a more reasonable size on the homepage. Look, it has text down there!
+
+
 # Pre-Alpha0.0.10
 _July 23, 2023_
 
